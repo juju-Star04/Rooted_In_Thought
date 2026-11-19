@@ -8,7 +8,6 @@
   --button-text: #f3eee3;
   --pink: #de9ac0;
   --pink-overlay: rgba(222, 154, 192, 0.45);
-  --search-background: #f3f1ec;
   --white: #ffffff;
   --calendar-ink: #1e2a18;
   --calendar-background: rgba(229, 200, 217, 0.21);
@@ -17,6 +16,7 @@
   --body-text: rgba(30, 35, 29, 0.85);
   --footer-text: rgba(30, 35, 29, 0.7);
   --line: rgba(30, 35, 29, 0.15);
+  --about-line: rgba(0, 0, 0, 0.15);
 }
 
 
@@ -863,70 +863,19 @@ a {
 
 
 /* =========================================
-   SEARCH BAR AND CREATE ENTRY BUTTON
+   CREATE ENTRY BUTTON
    ========================================= */
+/* The button sits 55px below the nav and 58px from the left edge */
 .journal-tools {
-  padding: 62px 55px 0 55px;
-}
-
-/* Search box on the left, round × button on the right */
-.search {
   display: flex;
-  align-items: center;
-  gap: 8px;
+  padding: 55px 0 0 58px;
 }
 
-.search-field {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  height: 71px;
-  box-sizing: border-box;
-  padding: 0 16px 0 12px;
-  background-color: var(--search-background);
-  border: 1px solid var(--white);
-  border-radius: 100px;
-  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.08);
-}
-
-.search-field img {
-  width: 21px;
-  height: 22px;
-}
-
-/* The text box itself has no border or background, so the pill shape shows through */
-.search-field input {
-  flex: 1;
-  border: 0;
-  background-color: transparent;
-  outline: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
-  font-size: 17px;
-  line-height: 22px;
-  color: var(--calendar-ink);
-}
-
-.search-clear {
-  width: 48px;
-  height: 48px;
-  background-color: var(--search-background);
-  border: 1px solid var(--white);
-  border-radius: 100px;
-  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.08);
-  color: var(--calendar-ink);
-  font-size: 30px;
-  line-height: 30px;
-  cursor: pointer;
-}
-
-/* White pill button 77px below the search bar */
+/* White pill button */
 .create-button {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  margin-top: 77px;
-  margin-left: 3px;
   padding: 12px 8px;
   background-color: var(--white);
   border-radius: 100px;
@@ -949,15 +898,25 @@ a {
 
 /* =========================================
    GRID OF ENTRY CARDS
-   Three cards per row. flex-wrap moves the 4th card down to a new row.
+   Three cards per row (uses .plant-row from the About page).
+   The space between rows is different for each row, like in Figma:
+   72px, 80px, then 113px. The last card sits 6px farther right.
    ========================================= */
 .entry-grid {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  column-gap: 24px;
-  row-gap: 72px;
-  padding: 72px 64px 96px 64px;
+  padding: 90px 64px 112px 64px;
+}
+
+.journal-row-2 {
+  margin-top: 72px;
+}
+
+.journal-row-3 {
+  margin-top: 80px;
+}
+
+.journal-row-4 {
+  margin-top: 113px;
+  margin-left: 6px;
 }
 
 /* White card with 8px of space around the photo and text */
@@ -996,4 +955,107 @@ a {
 .entry-card-caption {
   font-size: 26px;
   line-height: 33px;
+}
+
+/* =========================================================================
+   ABOUT PAGE (about.html)
+   Uses the site header, .entry-card, .card-photo and .entry-card-caption
+   from the Journal page.
+   ========================================================================= */
+
+
+/* =========================================
+   ABOUT ME
+   Total height: 71 + 40 + 32 + 523 + 87 + 1px line = 754px
+   (the section ends 851px from the top of the page, like in Figma)
+   ========================================= */
+.about-intro {
+  padding: 71px 0 87px 0;
+  border-bottom: 1px solid var(--about-line);
+}
+
+/* Libre Caslon Text has no SemiBold Italic on Google Fonts,
+   so the browser makes the italic a little bolder on its own */
+.about-title {
+  margin-left: 120px;
+  color: var(--calendar-ink);
+  font-family: "Libre Caslon Text", serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.32px;
+}
+
+/* Portrait on the left, text on the right */
+.about-content {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 32px;
+}
+
+/* The portrait is a PNG that is already cut into the blob shape in Figma */
+.about-portrait {
+  width: 727px;
+  height: 523px;
+  margin-left: 78px;
+}
+
+/* The text starts 79px lower than the top of the portrait */
+.about-text {
+  width: 496px;
+  margin-top: 79px;
+  margin-left: 56px;
+}
+
+.about-role {
+  font-family: "Libre Caslon Text", serif;
+  font-style: italic;
+  font-size: 36px;
+  line-height: 54px;
+}
+
+.about-name {
+  font-style: italic;
+  font-size: 32px;
+  line-height: 47px;
+}
+
+.about-paragraph {
+  margin-top: 28px;
+  color: var(--body-text);
+  font-size: 16px;
+  line-height: 26px;
+}
+
+.about-paragraph-second {
+  margin-top: 106px;
+}
+
+
+/* =========================================
+   MY PLANTS
+   Three cards per row. The space between rows is
+   different for each row, like in Figma (88px, 99px, 80px).
+   ========================================= */
+.about-plants {
+  padding: 96px 64px 131px 64px;
+}
+
+.plant-row {
+  display: flex;
+  align-items: flex-start; /* each card is only as tall as its own text */
+  gap: 24px;
+}
+
+.plant-row-2 {
+  margin-top: 88px;
+}
+
+.plant-row-3 {
+  margin-top: 99px;
+}
+
+.plant-row-4 {
+  margin-top: 80px;
 }

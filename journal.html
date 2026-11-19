@@ -33,18 +33,8 @@
 
   <main>
 
-    <!-- ===== SEARCH AND CREATE ENTRY ===== -->
+    <!-- ===== CREATE ENTRY BUTTON ===== -->
     <section class="journal-tools">
-
-      <!-- The × button is a "reset" button: clicking it clears the search box -->
-      <form class="search">
-        <div class="search-field">
-          <img src="images/search.svg" alt="">
-          <input type="text" placeholder="Search">
-          <img src="images/mic.svg" alt="">
-        </div>
-        <button class="search-clear" type="reset">×</button>
-      </form>
 
       <a class="create-button" href="#"><span class="create-plus">+</span> Create Entry</a>
 
@@ -54,95 +44,107 @@
     <!-- ===== ALL ENTRIES ===== -->
     <section class="entry-grid">
 
-      <a class="entry-card" href="#">
-        <div class="card-photo">
-          <img src="images/entry-caudata.jpg" alt="Hoya Caudata">
-          <p class="post-name">Hoya Caudata</p>
-        </div>
-        <p class="entry-card-date">Oct 2026 · 4 min read</p>
-        <p class="entry-card-caption">Are those dragon scales or leaves?</p>
-      </a>
+      <!-- Row 1 -->
+      <div class="plant-row">
+        <a class="entry-card" href="#">
+          <div class="card-photo">
+            <img src="images/entry-caudata.jpg" alt="Hoya Caudata">
+            <p class="post-name">Hoya Caudata</p>
+          </div>
+          <p class="entry-card-date">Oct 2026 · 4 min read</p>
+          <p class="entry-card-caption">Are those dragon scales or leaves?</p>
+        </a>
 
-      <a class="entry-card" href="#">
-        <div class="card-photo">
-          <img src="images/entry-grey-fairy.jpg" alt="Hoya Grey Fairy">
-          <p class="post-name">Hoya Grey Fairy</p>
-        </div>
-        <p class="entry-card-date">Oct 2026 · 3 min read</p>
-        <p class="entry-card-caption">Why new hoya leaves come in blushing pink</p>
-      </a>
+        <a class="entry-card" href="#">
+          <div class="card-photo">
+            <img src="images/entry-grey-fairy.jpg" alt="Hoya Grey Fairy">
+            <p class="post-name">Hoya Grey Fairy</p>
+          </div>
+          <p class="entry-card-date">Oct 2026 · 3 min read</p>
+          <p class="entry-card-caption">Why new hoya leaves come in blushing pink</p>
+        </a>
 
-      <a class="entry-card" href="#">
-        <div class="card-photo">
-          <img src="images/entry-sarawaka.jpg" alt="Hoya Sarawaka">
-          <p class="post-name">Hoya Sarawaka</p>
-        </div>
-        <p class="entry-card-date">Sep 2026 · 5 min read</p>
-        <p class="entry-card-caption">Stop guessing when to give your plant support.</p>
-      </a>
+        <a class="entry-card" href="#">
+          <div class="card-photo">
+            <img src="images/entry-sarawaka.jpg" alt="Hoya Sarawaka">
+            <p class="post-name">Hoya Sarawaka</p>
+          </div>
+          <p class="entry-card-date">Sep 2026 · 5 min read</p>
+          <p class="entry-card-caption">Stop guessing when to give your plant support.</p>
+        </a>
+      </div>
 
-      <a class="entry-card" href="#">
-        <div class="card-photo">
-          <img src="images/entry-tengchongensis.jpg" alt="Hoya Tengchongensis">
-          <p class="post-name post-name-two-lines">Hoya<br>Tengchongensis</p>
-        </div>
-        <p class="entry-card-date">Oct 2026 · 4 min read</p>
-        <p class="entry-card-caption">...</p>
-      </a>
+      <!-- Row 2 -->
+      <div class="plant-row journal-row-2">
+        <a class="entry-card" href="#">
+          <div class="card-photo">
+            <img src="images/entry-tengchongensis.jpg" alt="Hoya Tengchongensis">
+            <p class="post-name post-name-two-lines">Hoya<br>Tengchongensis</p>
+          </div>
+          <p class="entry-card-date">Oct 2026 · 4 min read</p>
+          <p class="entry-card-caption">...</p>
+        </a>
 
-      <a class="entry-card" href="lyi-prism.html">
-        <div class="card-photo">
-          <img src="images/entry-lyi-prism.jpg" alt="Hoya Lyi Prism">
-          <p class="post-name">Hoya Lyi Prism</p>
-        </div>
-        <p class="entry-card-date">Oct 2026 · 3 min read</p>
-        <p class="entry-card-caption">Why new hoya leaves come in blushing pink</p>
-      </a>
+        <a class="entry-card" href="lyi-prism.html">
+          <div class="card-photo">
+            <img src="images/entry-lyi-prism.jpg" alt="Hoya Lyi Prism">
+            <p class="post-name">Hoya Lyi Prism</p>
+          </div>
+          <p class="entry-card-date">Oct 2026 · 3 min read</p>
+          <p class="entry-card-caption">Why new hoya leaves come in blushing pink</p>
+        </a>
 
-      <a class="entry-card" href="#">
-        <div class="card-photo">
-          <img src="images/entry-mathilde-variegated.jpg" alt="Hoya Mathilde Variegated">
-          <p class="post-name post-name-two-lines">Hoya Mathilde<br>Variegated</p>
-        </div>
-        <p class="entry-card-date">Sep 2026 · 5 min read</p>
-        <p class="entry-card-caption">...</p>
-      </a>
+        <a class="entry-card" href="#">
+          <div class="card-photo">
+            <img src="images/entry-mathilde-variegated.jpg" alt="Hoya Mathilde Variegated">
+            <p class="post-name post-name-two-lines">Hoya Mathilde<br>Variegated</p>
+          </div>
+          <p class="entry-card-date">Sep 2026 · 5 min read</p>
+          <p class="entry-card-caption">...</p>
+        </a>
+      </div>
 
-      <a class="entry-card" href="#">
-        <div class="card-photo">
-          <img src="images/entry-nova-ghost.jpg" alt="Hoya Nova Ghost">
-          <p class="post-name">Hoya Nova Ghost</p>
-        </div>
-        <p class="entry-card-date">Oct 2026 · 4 min read</p>
-        <p class="entry-card-caption">......</p>
-      </a>
+      <!-- Row 3 -->
+      <div class="plant-row journal-row-3">
+        <a class="entry-card" href="#">
+          <div class="card-photo">
+            <img src="images/entry-nova-ghost.jpg" alt="Hoya Nova Ghost">
+            <p class="post-name">Hoya Nova Ghost</p>
+          </div>
+          <p class="entry-card-date">Oct 2026 · 4 min read</p>
+          <p class="entry-card-caption">......</p>
+        </a>
 
-      <a class="entry-card" href="#">
-        <div class="card-photo">
-          <img src="images/entry-mathilde.jpg" alt="Hoya Mathilde">
-          <p class="post-name">Hoya Mathilde</p>
-        </div>
-        <p class="entry-card-date">Oct 2026 · 3 min read</p>
-        <p class="entry-card-caption">......</p>
-      </a>
+        <a class="entry-card" href="#">
+          <div class="card-photo">
+            <img src="images/entry-mathilde.jpg" alt="Hoya Mathilde">
+            <p class="post-name">Hoya Mathilde</p>
+          </div>
+          <p class="entry-card-date">Oct 2026 · 3 min read</p>
+          <p class="entry-card-caption">......</p>
+        </a>
 
-      <a class="entry-card" href="#">
-        <div class="card-photo">
-          <img src="images/entry-compacta-variegated.jpg" alt="Hoya Compacta Variegated">
-          <p class="post-name post-name-two-lines">Hoya Compacta<br>Variegated</p>
-        </div>
-        <p class="entry-card-date">Sep 2026 · 5 min read</p>
-        <p class="entry-card-caption">....</p>
-      </a>
+        <a class="entry-card" href="#">
+          <div class="card-photo">
+            <img src="images/entry-compacta-variegated.jpg" alt="Hoya Compacta Variegated">
+            <p class="post-name post-name-two-lines">Hoya Compacta<br>Variegated</p>
+          </div>
+          <p class="entry-card-date">Sep 2026 · 5 min read</p>
+          <p class="entry-card-caption">....</p>
+        </a>
+      </div>
 
-      <a class="entry-card" href="#">
-        <div class="card-photo">
-          <img src="images/entry-black-cat.jpg" alt="Hoya Black Cat">
-          <p class="post-name">Hoya Black Cat</p>
-        </div>
-        <p class="entry-card-date">Oct 2026 · 4 min read</p>
-        <p class="entry-card-caption">......</p>
-      </a>
+      <!-- Row 4 -->
+      <div class="plant-row journal-row-4">
+        <a class="entry-card" href="#">
+          <div class="card-photo">
+            <img src="images/entry-black-cat.jpg" alt="Hoya Black Cat">
+            <p class="post-name">Hoya Black Cat</p>
+          </div>
+          <p class="entry-card-date">Oct 2026 · 4 min read</p>
+          <p class="entry-card-caption">......</p>
+        </a>
+      </div>
 
     </section>
 
