@@ -110,8 +110,7 @@
       </div>
 
       <div class="modal-options">
-        <!-- No "new album" screen yet in Figma, so this one just closes for now -->
-        <button class="modal-option" type="button" data-close>
+        <button class="modal-option" type="button" data-switch="create-album-modal">
           <span class="option-panel">
             <img src="images/week-01.jpg" alt="">
             <span class="card-tag">New album</span>
@@ -231,6 +230,77 @@
       </div>
 
     </div>
+  </div>
+
+  <!-- ===== POP-UP: CREATE ALBUM ===== -->
+  <div class="modal-overlay" id="create-album-modal">
+    <form class="modal modal-form" role="dialog" aria-modal="true" aria-labelledby="create-album-title" onsubmit="event.preventDefault(); closeModals();">
+
+      <div class="modal-header">
+        <div class="modal-heading">
+          <p class="eyebrow">New album &nbsp;·&nbsp; Growth gallery</p>
+          <h2 class="modal-title" id="create-album-title">Create album</h2>
+        </div>
+        <button class="modal-close" type="button" data-close aria-label="Close">
+          <img src="images/icon-close.svg" alt="">
+        </button>
+      </div>
+
+      <label class="field">
+        <span class="field-label">Album name</span>
+        <input class="field-input field-input-title" type="text" name="name" placeholder="Plant name…">
+      </label>
+
+      <div class="form-body">
+
+        <!-- The whole pink box opens the file picker; you can pick several photos -->
+        <label class="cover-upload">
+          <input type="file" name="photos" accept="image/jpeg, image/png" multiple>
+          <span class="cover-plus"><img src="images/icon-add-white.svg" alt=""></span>
+          <span class="cover-title">Add photos</span>
+          <span class="cover-hint">JPG or PNG &nbsp;·&nbsp; up to 10MB each</span>
+          <img class="cover-preview" alt="" hidden>
+        </label>
+
+        <div class="form-details">
+
+          <div class="field">
+            <span class="field-label">Plant</span>
+            <div class="field-input plant-picker">
+              <div class="plant-picker-text">
+                <p class="plant-picker-name plant-picker-empty">Choose a plant</p>
+                <p class="plant-picker-note">Or add a new one</p>
+              </div>
+              <span aria-hidden="true">▾</span>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <label class="field">
+              <span class="field-label">First photo date</span>
+              <input class="field-input" type="text" name="date" value="Nov 28, 2026">
+            </label>
+
+            <label class="field">
+              <span class="field-label">Measurement (optional)</span>
+              <input class="field-input" type="text" name="measurement" placeholder="e.g. 2 leaves, 3 in">
+            </label>
+          </div>
+
+          <label class="field">
+            <span class="field-label">Caption</span>
+            <textarea class="field-input field-input-story" name="caption" placeholder="What does it look like right now?"></textarea>
+          </label>
+
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="button button-modal button-outline" type="button" data-close>Cancel</button>
+        <button class="button button-modal" type="submit">Create album →</button>
+      </div>
+
+    </form>
   </div>
 
   <!-- Scales the page to fit the window, like Figma's preview -->

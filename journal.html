@@ -175,14 +175,14 @@
           <span class="option-text">Write a plant note with photos, care tips and a story.</span>
         </button>
 
-        <a class="modal-option" href="care-calendar.html">
+        <button class="modal-option" type="button" data-switch="create-calendar-modal">
           <span class="option-panel">
             <img src="images/entry-grey-fairy.jpg" alt="">
             <span class="card-tag">Care Calendar</span>
             <span class="option-name">Create Calendar</span>
           </span>
           <span class="option-text">Schedule waterings, light and feeding for one plant.</span>
-        </a>
+        </button>
       </div>
 
     </div>
@@ -262,6 +262,103 @@
       <div class="modal-actions">
         <button class="button button-modal button-outline" type="button" data-close>Save draft</button>
         <button class="button button-modal" type="submit">Publish entry →</button>
+      </div>
+
+    </form>
+  </div>
+
+  <!-- ===== POP-UP: CREATE CALENDAR ===== -->
+  <div class="modal-overlay" id="create-calendar-modal">
+    <form class="modal modal-form" role="dialog" aria-modal="true" aria-labelledby="create-calendar-title" onsubmit="event.preventDefault(); location.href = 'care-calendar.html';">
+
+      <div class="modal-header">
+        <div class="modal-heading">
+          <p class="eyebrow">New calendar &nbsp;·&nbsp; Care calendar</p>
+          <h2 class="modal-title" id="create-calendar-title">Create calendar</h2>
+        </div>
+        <button class="modal-close modal-close-pink" type="button" data-close aria-label="Close">
+          <img src="images/icon-close.svg" alt="">
+        </button>
+      </div>
+
+      <label class="field">
+        <span class="field-label">Calendar name</span>
+        <input class="field-input field-input-title" type="text" name="name" placeholder="Name this calendar…">
+      </label>
+
+      <div class="form-body">
+
+        <!-- The photo that sits behind the month name -->
+        <label class="cover-upload">
+          <input type="file" name="header" accept="image/jpeg, image/png">
+          <span class="cover-plus"><img src="images/icon-add-white.svg" alt=""></span>
+          <span class="cover-title">Add header photo</span>
+          <span class="cover-hint">Shown behind the month name</span>
+          <img class="cover-preview" alt="" hidden>
+        </label>
+
+        <div class="form-details">
+
+          <div class="field">
+            <span class="field-label">Plant</span>
+            <div class="field-input plant-picker">
+              <img src="images/entry-photo.jpg" alt="">
+              <div class="plant-picker-text">
+                <p class="plant-picker-name">Hoya Lyi Prism</p>
+                <p class="plant-picker-note">Care Calendar No. 04</p>
+              </div>
+              <span aria-hidden="true">▾</span>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <label class="field">
+              <span class="field-label">Water every</span>
+              <span class="select-wrap">
+                <select class="field-input" name="water">
+                  <option>3 days</option>
+                  <option>5 days</option>
+                  <option selected>7 days</option>
+                  <option>10 days</option>
+                  <option>14 days</option>
+                </select>
+                <span class="select-arrow" aria-hidden="true">▾</span>
+              </span>
+            </label>
+
+            <label class="field">
+              <span class="field-label">Grow light</span>
+              <input class="field-input" type="text" name="light" value="12 hours a day">
+            </label>
+          </div>
+
+          <div class="field-row">
+            <label class="field">
+              <span class="field-label">Feed every</span>
+              <span class="select-wrap">
+                <select class="field-input" name="feed">
+                  <option>7 days</option>
+                  <option selected>14 days</option>
+                  <option>21 days</option>
+                  <option>28 days</option>
+                </select>
+                <span class="select-arrow" aria-hidden="true">▾</span>
+              </span>
+            </label>
+
+            <label class="field">
+              <span class="field-label">Start date</span>
+              <input class="field-input" type="text" name="start" value="Nov 1, 2026">
+            </label>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Create calendar opens the Care Calendar page -->
+      <div class="modal-actions">
+        <button class="button button-modal button-outline" type="button" data-close>Cancel</button>
+        <button class="button button-modal" type="submit">Create calendar →</button>
       </div>
 
     </form>

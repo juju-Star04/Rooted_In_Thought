@@ -2023,3 +2023,8 @@ a {
   font-size: 14px;
 }
 
+
+/* "Choose a plant" is a placeholder until a plant is picked */
+.plant-picker-empty {
+  color: rgba(30, 35, 29, 0.45);
+}
