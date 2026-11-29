@@ -8,7 +8,7 @@
   <!-- Fonts from Google Fonts: DM Sans and Libre Caslon Text -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Libre+Caslon+Text:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Text:ital@0;1&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -36,7 +36,7 @@
     <!-- ===== CREATE ENTRY BUTTON ===== -->
     <section class="journal-tools">
 
-      <a class="create-button" href="#"><span class="create-plus">+</span> Create Entry</a>
+      <button class="create-button" type="button" data-open="new-modal"><span class="create-plus">+</span> Create Entry</button>
 
     </section>
 
@@ -82,7 +82,7 @@
             <p class="post-name post-name-two-lines">Hoya<br>Tengchongensis</p>
           </div>
           <p class="entry-card-date">Oct 2026 · 4 min read</p>
-          <p class="entry-card-caption">...</p>
+          <p class="entry-card-caption">Small leaves, big appetite for climbing.</p>
         </a>
 
         <a class="entry-card" href="lyi-prism.html">
@@ -100,7 +100,7 @@
             <p class="post-name post-name-two-lines">Hoya Mathilde<br>Variegated</p>
           </div>
           <p class="entry-card-date">Sep 2026 · 5 min read</p>
-          <p class="entry-card-caption">...</p>
+          <p class="entry-card-caption">Every new leaf is a surprise.</p>
         </a>
       </div>
 
@@ -112,7 +112,7 @@
             <p class="post-name">Hoya Nova Ghost</p>
           </div>
           <p class="entry-card-date">Oct 2026 · 4 min read</p>
-          <p class="entry-card-caption">......</p>
+          <p class="entry-card-caption">The quiet one that keeps surprising me.</p>
         </a>
 
         <a class="entry-card" href="#">
@@ -121,7 +121,7 @@
             <p class="post-name">Hoya Mathilde</p>
           </div>
           <p class="entry-card-date">Oct 2026 · 3 min read</p>
-          <p class="entry-card-caption">......</p>
+          <p class="entry-card-caption">The plant behind my Grey Fairy.</p>
         </a>
 
         <a class="entry-card" href="#">
@@ -130,7 +130,7 @@
             <p class="post-name post-name-two-lines">Hoya Compacta<br>Variegated</p>
           </div>
           <p class="entry-card-date">Sep 2026 · 5 min read</p>
-          <p class="entry-card-caption">....</p>
+          <p class="entry-card-caption">Learning to love the curls.</p>
         </a>
       </div>
 
@@ -142,7 +142,7 @@
             <p class="post-name">Hoya Black Cat</p>
           </div>
           <p class="entry-card-date">Oct 2026 · 4 min read</p>
-          <p class="entry-card-caption">......</p>
+          <p class="entry-card-caption">Dark leaves, spotty patterns, no regrets.</p>
         </a>
       </div>
 
@@ -150,8 +150,128 @@
 
   </main>
 
+  <!-- ===== POP-UP: WHAT ARE WE PLANTING TODAY? ===== -->
+  <div class="modal-overlay" id="new-modal">
+    <div class="modal modal-choice" role="dialog" aria-modal="true" aria-labelledby="new-title">
+
+      <div class="modal-header">
+        <div class="modal-heading">
+          <p class="eyebrow">New &nbsp;·&nbsp; Journal</p>
+          <h2 class="modal-title" id="new-title">What are we planting today?</h2>
+          <p class="modal-subtitle">Start a new journal entry, or set up a care calendar for a plant.</p>
+        </div>
+        <button class="modal-close modal-close-pink" type="button" data-close aria-label="Close">
+          <img src="images/icon-close.svg" alt="">
+        </button>
+      </div>
+
+      <div class="modal-options">
+        <button class="modal-option" type="button" data-switch="create-entry-modal">
+          <span class="option-panel">
+            <img src="images/entry-caudata.jpg" alt="">
+            <span class="card-tag">Journal</span>
+            <span class="option-name">Create Entry</span>
+          </span>
+          <span class="option-text">Write a plant note with photos, care tips and a story.</span>
+        </button>
+
+        <a class="modal-option" href="care-calendar.html">
+          <span class="option-panel">
+            <img src="images/entry-grey-fairy.jpg" alt="">
+            <span class="card-tag">Care Calendar</span>
+            <span class="option-name">Create Calendar</span>
+          </span>
+          <span class="option-text">Schedule waterings, light and feeding for one plant.</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ===== POP-UP: CREATE ENTRY ===== -->
+  <div class="modal-overlay" id="create-entry-modal">
+    <form class="modal modal-form" role="dialog" aria-modal="true" aria-labelledby="create-entry-title" onsubmit="event.preventDefault(); closeModals();">
+
+      <div class="modal-header">
+        <div class="modal-heading">
+          <p class="eyebrow">New entry &nbsp;·&nbsp; Journal</p>
+          <h2 class="modal-title" id="create-entry-title">Create entry</h2>
+        </div>
+        <button class="modal-close modal-close-pink" type="button" data-close aria-label="Close">
+          <img src="images/icon-close.svg" alt="">
+        </button>
+      </div>
+
+      <label class="field">
+        <span class="field-label">Entry title</span>
+        <input class="field-input field-input-title" type="text" name="title" placeholder="Title…">
+      </label>
+
+      <div class="form-body">
+
+        <!-- The whole pink box opens the file picker -->
+        <label class="cover-upload">
+          <input type="file" name="cover" accept="image/jpeg, image/png">
+          <span class="cover-plus"><img src="images/icon-add-white.svg" alt=""></span>
+          <span class="cover-title">Add cover photo</span>
+          <span class="cover-hint">JPG or PNG &nbsp;·&nbsp; up to 10MB</span>
+          <img class="cover-preview" alt="" hidden>
+        </label>
+
+        <div class="form-details">
+
+          <div class="field">
+            <span class="field-label">Plant</span>
+            <div class="field-input plant-picker">
+              <img src="images/entry-photo.jpg" alt="">
+              <div class="plant-picker-text">
+                <p class="plant-picker-name">Hoya Lyi Prism</p>
+                <p class="plant-picker-note">Plant Note No. 07</p>
+              </div>
+              <span aria-hidden="true">▾</span>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <label class="field">
+              <span class="field-label">Category</span>
+              <span class="select-wrap">
+                <select class="field-input" name="category">
+                  <option>Plant Notes</option>
+                  <option>Care Guides</option>
+                </select>
+                <span class="select-arrow" aria-hidden="true">▾</span>
+              </span>
+            </label>
+
+            <label class="field">
+              <span class="field-label">Date</span>
+              <input class="field-input" type="text" name="date" value="Nov 7, 2026">
+            </label>
+          </div>
+
+          <label class="field">
+            <span class="field-label">Story</span>
+            <textarea class="field-input field-input-story" name="story" placeholder="Start writing… what changed, what you tried, what you learned."></textarea>
+          </label>
+
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="button button-modal button-outline" type="button" data-close>Save draft</button>
+        <button class="button button-modal" type="submit">Publish entry →</button>
+      </div>
+
+    </form>
+  </div>
+
+
   <!-- Scales the page to fit the window, like Figma's preview -->
   <script src="scale.js"></script>
+  <!-- Opens and closes the pop-ups -->
+  <script src="modals.js"></script>
 
 </body>
 </html>

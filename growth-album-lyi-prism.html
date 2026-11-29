@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoya Lyi Prism Album · Rooted in Thought</title>
+
+  <!-- Fonts from Google Fonts: DM Sans, Libre Caslon Text, and Nunito (stand-in for SF Compact Rounded) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;900&family=Libre+Caslon+Text:ital@0;1&family=Nunito:wght@300;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main>
+
+    <!-- ===== PHOTO HERO ===== -->
+    <section class="photo-hero photo-hero-album">
+      <!-- Round back button in the top left corner -->
+      <a class="back-button" href="growth-gallery.html" aria-label="Back to the growth gallery">‹</a>
+
+      <p class="photo-hero-note">Growth Album<br>No. 01</p>
+      <h1 class="photo-hero-title">Hoya Lyi Prism</h1>
+      <p class="photo-hero-subtitle">Every node, from cutting to climbing</p>
+      <p class="photo-hero-meta">8 photos &nbsp;·&nbsp; Mar 2024 — Oct 2026</p>
+      <p class="photo-hero-signature">Rooted in thought</p>
+      <p class="photo-hero-side">Growth log</p>
+    </section>
+
+
+    <!-- ===== FILTER BAR ===== -->
+    <section class="filter-bar">
+      <div class="chips">
+        <button class="chip chip-active" type="button" data-year="all" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-year="2024" aria-pressed="false">2024</button>
+        <button class="chip" type="button" data-year="2025" aria-pressed="false">2025</button>
+        <button class="chip" type="button" data-year="2026" aria-pressed="false">2026</button>
+      </div>
+
+      <button class="create-button" type="button" data-open="add-photos-modal"><span class="create-plus">+</span> Add Photos</button>
+    </section>
+
+
+    <!-- ===== PHOTO GRID ===== -->
+    <section class="photo-grid">
+
+      <article class="grid-photo" data-year="2024">
+        <div class="photo-panel">
+          <img src="images/album-lyi-01.png" alt="Hoya Lyi Prism, Mar 2024">
+          <p class="card-tag">Cutting arrives</p>
+        </div>
+        <p class="card-date">Mar 2024</p>
+        <p class="grid-photo-caption">Four leaves, one node, a lot of hope.</p>
+      </article>
+
+      <article class="grid-photo" data-year="2025">
+        <div class="photo-panel">
+          <img src="images/album-lyi-02.png" alt="Hoya Lyi Prism, Jan 2025">
+          <p class="card-tag">Leaf 02</p>
+        </div>
+        <p class="card-date">Jan 2025</p>
+        <p class="grid-photo-caption">A second leaf, blushing pink at the edges.</p>
+      </article>
+
+      <article class="grid-photo" data-year="2025">
+        <div class="photo-panel">
+          <img src="images/album-lyi-03.png" alt="Hoya Lyi Prism, Sep 2025">
+          <p class="card-tag">Trellis</p>
+        </div>
+        <p class="card-date">Sep 2025</p>
+        <p class="grid-photo-caption">More growth.</p>
+      </article>
+
+      <article class="grid-photo" data-year="2026">
+        <div class="photo-panel">
+          <img src="images/album-lyi-04.png" alt="Hoya Lyi Prism, Jan 2026">
+          <p class="card-tag">Today</p>
+        </div>
+        <p class="card-date">Jan 2026</p>
+        <p class="grid-photo-caption">Many new nodes. Third time’s a charm.</p>
+      </article>
+
+    </section>
+
+  </main>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p class="footer-wordmark">Rooted in thought</p>
+    <p class="footer-copyright">© 2026 Rooted in Thought</p>
+  </footer>
+
+
+  <!-- ===== POP-UP: WHERE SHOULD THESE GO? ===== -->
+  <div class="modal-overlay" id="add-photos-modal">
+    <div class="modal modal-choice" role="dialog" aria-modal="true" aria-labelledby="add-photos-title">
+
+      <div class="modal-header">
+        <div class="modal-heading">
+          <p class="eyebrow">Add photos &nbsp;·&nbsp; Growth gallery</p>
+          <h2 class="modal-title" id="add-photos-title">Where should these go?</h2>
+          <p class="modal-subtitle">Start a fresh growth album, or add to one you already keep.</p>
+        </div>
+        <button class="modal-close" type="button" data-close aria-label="Close">
+          <img src="images/icon-close.svg" alt="">
+        </button>
+      </div>
+
+      <div class="modal-options">
+        <!-- No "new album" screen yet in Figma, so this one just closes for now -->
+        <button class="modal-option" type="button" data-close>
+          <span class="option-panel">
+            <img src="images/week-01.jpg" alt="">
+            <span class="card-tag">New album</span>
+            <span class="option-name">Create Album</span>
+          </span>
+          <span class="option-text">Begin tracking a new plant from its very first leaf.</span>
+        </button>
+
+        <button class="modal-option" type="button" data-switch="choose-album-modal">
+          <span class="option-panel">
+            <img src="images/week-32.jpg" alt="">
+            <span class="card-tag">2 albums</span>
+            <span class="option-name">Add To Album</span>
+          </span>
+          <span class="option-text">Drop new photos into an album you already have.</span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ===== POP-UP: CHOOSE AN ALBUM ===== -->
+  <div class="modal-overlay" id="choose-album-modal">
+    <div class="modal modal-albums" role="dialog" aria-modal="true" aria-labelledby="choose-album-title">
+
+      <div class="modal-header">
+        <div class="modal-heading">
+          <p class="eyebrow">Add to album &nbsp;·&nbsp; 3 photos selected</p>
+          <h2 class="modal-title" id="choose-album-title">Choose an album</h2>
+        </div>
+        <button class="modal-close" type="button" data-close aria-label="Close">
+          <img src="images/icon-close.svg" alt="">
+        </button>
+      </div>
+
+      <div class="album-grid">
+        <button class="album-choice" type="button" aria-pressed="true" data-album="Hoya Lyi Prism">
+          <span class="album-cover">
+            <img src="images/entry-lyi-prism.jpg" alt="">
+            <span class="album-check"><img src="images/icon-check.svg" alt=""></span>
+          </span>
+          <span class="album-choice-name">Hoya Lyi Prism</span>
+          <span class="album-choice-count">12 photos</span>
+        </button>
+
+        <button class="album-choice" type="button" aria-pressed="false" data-album="Mathilde Variegated">
+          <span class="album-cover">
+            <img src="images/week-01.jpg" alt="">
+            <span class="album-check"><img src="images/icon-check.svg" alt=""></span>
+          </span>
+          <span class="album-choice-name">Mathilde Variegated</span>
+          <span class="album-choice-count">24 photos</span>
+        </button>
+
+        <button class="album-choice" type="button" aria-pressed="false" data-album="Hoya Grey Fairy">
+          <span class="album-cover">
+            <img src="images/entry-grey-fairy.jpg" alt="">
+            <span class="album-check"><img src="images/icon-check.svg" alt=""></span>
+          </span>
+          <span class="album-choice-name">Hoya Grey Fairy</span>
+          <span class="album-choice-count">9 photos</span>
+        </button>
+
+        <button class="album-choice" type="button" aria-pressed="false" data-album="Hoya Caudata">
+          <span class="album-cover">
+            <img src="images/entry-caudata.jpg" alt="">
+            <span class="album-check"><img src="images/icon-check.svg" alt=""></span>
+          </span>
+          <span class="album-choice-name">Hoya Caudata</span>
+          <span class="album-choice-count">6 photos</span>
+        </button>
+
+        <button class="album-choice" type="button" aria-pressed="false" data-album="Hoya Sarawaka">
+          <span class="album-cover">
+            <img src="images/entry-sarawaka.jpg" alt="">
+            <span class="album-check"><img src="images/icon-check.svg" alt=""></span>
+          </span>
+          <span class="album-choice-name">Hoya Sarawaka</span>
+          <span class="album-choice-count">14 photos</span>
+        </button>
+
+        <button class="album-choice" type="button" aria-pressed="false" data-album="Hoya Tengchongensis">
+          <span class="album-cover">
+            <img src="images/entry-tengchongensis.jpg" alt="">
+            <span class="album-check"><img src="images/icon-check.svg" alt=""></span>
+          </span>
+          <span class="album-choice-name">Hoya Tengchongensis</span>
+          <span class="album-choice-count">4 photos</span>
+        </button>
+
+        <button class="album-choice" type="button" aria-pressed="false" data-album="Hoya Nova Ghost">
+          <span class="album-cover">
+            <img src="images/entry-nova-ghost.jpg" alt="">
+            <span class="album-check"><img src="images/icon-check.svg" alt=""></span>
+          </span>
+          <span class="album-choice-name">Hoya Nova Ghost</span>
+          <span class="album-choice-count">7 photos</span>
+        </button>
+
+        <button class="album-choice" type="button" aria-pressed="false" data-album="Hoya Black Cat">
+          <span class="album-cover">
+            <img src="images/entry-black-cat.jpg" alt="">
+            <span class="album-check"><img src="images/icon-check.svg" alt=""></span>
+          </span>
+          <span class="album-choice-name">Hoya Black Cat</span>
+          <span class="album-choice-count">5 photos</span>
+        </button>
+      </div>
+
+      <div class="modal-actions modal-actions-split">
+        <p class="selected-label" id="selected-album">Selected: Hoya Lyi Prism</p>
+        <div class="modal-actions-buttons">
+          <button class="button button-modal button-outline" type="button" data-close>Cancel</button>
+          <button class="button button-modal" type="button" data-close>Add 3 photos →</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scales the page to fit the window, like Figma's preview -->
+  <script src="scale.js"></script>
+  <!-- Opens and closes the pop-ups and runs the year filter -->
+  <script src="modals.js"></script>
+
+</body>
+</html>

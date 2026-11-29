@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Care Calendar · Rooted in Thought</title>
+
+  <!-- Fonts from Google Fonts: DM Sans, Libre Caslon Text, and Nunito (stand-in for SF Compact Rounded) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;900&family=Libre+Caslon+Text:ital@0;1&family=Nunito:wght@300;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main>
+
+    <!-- ===== PHOTO HERO ===== -->
+    <section class="photo-hero photo-hero-calendar">
+      <!-- Round back button in the top left corner -->
+      <a class="back-button" href="index.html" aria-label="Back to home">‹</a>
+
+      <p class="photo-hero-note">Care Calendar<br>No. 04</p>
+      <h1 class="photo-hero-title">Hoya Lyi Prism</h1>
+      <p class="photo-hero-subtitle">Water once a week, bright light, and a lot of patience</p>
+      <p class="photo-hero-meta">November 2026 &nbsp;·&nbsp; 4 waterings scheduled</p>
+      <p class="photo-hero-signature">Rooted in thought</p>
+      <p class="photo-hero-side">Care log</p>
+    </section>
+
+
+    <!-- ===== THIS MONTH, AT A GLANCE ===== -->
+    <section class="stats stats-care">
+
+      <p class="stats-heading">This month,<br>at a glance</p>
+
+      <div class="stat">
+        <p class="stat-number">7</p>
+        <p class="stat-label">Days between waterings</p>
+      </div>
+
+      <div class="stat">
+        <p class="stat-number">12h</p>
+        <p class="stat-label">T5 grow light per day</p>
+      </div>
+
+      <div class="stat">
+        <p class="stat-number">Mon 30</p>
+        <p class="stat-label">Next watering</p>
+      </div>
+
+    </section>
+
+
+    <!-- ===== CARE CALENDAR ===== -->
+    <section class="calendar-section">
+
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Care calendar &nbsp;·&nbsp; Hoya Lyi Prism</p>
+          <h2 class="section-title">November</h2>
+        </div>
+
+        <div class="legend">
+          <p class="legend-item"><img src="images/water-drop-pink.svg" alt=""> Water</p>
+          <p class="legend-item"><img src="images/sun-pink.svg" alt=""> Light</p>
+        </div>
+      </div>
+
+      <!-- The wrapper lets the pink toggle hang over the calendar's right edge -->
+      <div class="calendar-wrap">
+
+        <div class="calendar">
+
+          <!-- Photo header: NOVEMBER and the label on the left, 2026 stacked on the right -->
+          <div class="calendar-photo">
+            <div class="calendar-photo-left">
+              <p class="calendar-month">November</p>
+              <p class="calendar-label">Care calendar · Hoya Lyi Prism</p>
+            </div>
+            <p class="calendar-year">2<br>0<br>2<br>6</p>
+          </div>
+
+          <ul class="weekdays">
+            <li>SUN</li>
+            <li>MON</li>
+            <li>TUE</li>
+            <li>WED</li>
+            <li>THU</li>
+            <li>FRI</li>
+            <li>SAT</li>
+          </ul>
+
+          <!-- Week 1 -->
+          <ul class="week">
+            <li class="day first-day">
+              <p class="day-top">1 <img src="images/moon-last-quarter.svg" alt="Last quarter moon"></p>
+            </li>
+            <li class="day"><p class="day-top">2</p></li>
+            <li class="day"><p class="day-top">3</p></li>
+            <li class="day"><p class="day-top">4</p></li>
+            <li class="day"><p class="day-top">5</p></li>
+            <li class="day"><p class="day-top">6</p></li>
+            <li class="day"><p class="day-top">7</p></li>
+          </ul>
+
+          <!-- Week 2 -->
+          <ul class="week">
+            <li class="day first-day"><p class="day-top">8</p></li>
+            <li class="day">
+              <p class="day-top">9 <img src="images/moon-new.svg" alt="New moon"></p>
+            </li>
+            <li class="day"><p class="day-top">10</p></li>
+            <li class="day">
+              <p class="day-top">11</p>
+              <p class="holiday">Veterans Day</p>
+            </li>
+            <li class="day"><p class="day-top">12</p></li>
+            <li class="day"><p class="day-top">13</p></li>
+            <li class="day"><p class="day-top">14</p></li>
+          </ul>
+
+          <!-- Week 3 -->
+          <ul class="week">
+            <li class="day first-day"><p class="day-top">15</p></li>
+            <li class="day"><p class="day-top">16</p></li>
+            <li class="day">
+              <p class="day-top">17 <img src="images/moon-first-quarter.svg" alt="First quarter moon"></p>
+            </li>
+            <li class="day"><p class="day-top">18</p></li>
+            <li class="day"><p class="day-top">19</p></li>
+            <li class="day"><p class="day-top">20</p></li>
+            <li class="day"><p class="day-top">21</p></li>
+          </ul>
+
+          <!-- Week 4 -->
+          <ul class="week">
+            <li class="day first-day"><p class="day-top">22</p></li>
+            <li class="day"><p class="day-top">23</p></li>
+            <li class="day">
+              <p class="day-top">24 <img src="images/moon-full.svg" alt="Full moon"></p>
+            </li>
+            <li class="day"><p class="day-top">25</p></li>
+            <li class="day">
+              <p class="day-top">26</p>
+              <p class="holiday">Thanksgiving</p>
+            </li>
+            <li class="day"><p class="day-top">27</p></li>
+            <li class="day"><p class="day-top">28</p></li>
+          </ul>
+
+          <!-- Week 5 -->
+          <ul class="week">
+            <li class="day first-day"><p class="day-top">29</p></li>
+            <li class="day"><p class="day-top">30</p></li>
+            <li class="day"></li>
+            <li class="day"></li>
+            <li class="day"></li>
+            <li class="day"></li>
+            <li class="day"></li>
+          </ul>
+
+        </div>
+
+        <!-- Pink pill with the Light and Water switches -->
+        <div class="care-toggle">
+          <button type="button" aria-pressed="true" aria-label="Show light">
+            <img src="images/sun-pink.svg" alt="">
+          </button>
+          <button type="button" aria-pressed="true" aria-label="Show waterings">
+            <img src="images/water-drop-pink.svg" alt="">
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p class="footer-wordmark">Rooted in thought</p>
+    <p class="footer-copyright">© 2026 Rooted in Thought</p>
+  </footer>
+
+  <!-- Scales the page to fit the window, like Figma's preview -->
+  <script src="scale.js"></script>
+  <!-- Runs the Light and Water switches -->
+  <script src="modals.js"></script>
+
+</body>
+</html>
