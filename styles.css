@@ -131,7 +131,7 @@ a {
   display: flex;
   /* The hero photo fills the background, with a see-through pink layer on top.
      The first layer (the gradient) is one solid color: pink at 45% opacity. */
-  background-image: linear-gradient(var(--pink-overlay), var(--pink-overlay)), url("Images/hero-photo.JPG");
+  background-image: linear-gradient(var(--pink-overlay), var(--pink-overlay)), url("Images/hero-photo.jpg");
   background-size: cover;
   background-position: center;
   color: var(--white);
