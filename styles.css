@@ -131,7 +131,7 @@ a {
   display: flex;
   /* The hero photo fills the background, with a see-through pink layer on top.
      The first layer (the gradient) is one solid color: pink at 45% opacity. */
-  background-image: linear-gradient(var(--pink-overlay), var(--pink-overlay)), url("images/hero-photo.jpg");
+  background-image: linear-gradient(var(--pink-overlay), var(--pink-overlay)), url("Images/hero-photo.JPG");
   background-size: cover;
   background-position: center;
   color: var(--white);
@@ -463,7 +463,7 @@ a {
   display: flex;
   justify-content: space-between;
   height: 379px;
-  background-image: url("images/calendar-photo.png");
+  background-image: url("Images/calendar-photo.png");
   background-size: cover;
   background-position: center;
 }
@@ -631,7 +631,7 @@ a {
 .entry-hero {
   display: flex;
   /* The background photo with a see-through pink layer on top */
-  background-image: linear-gradient(var(--pink-overlay), var(--pink-overlay)), url("images/care-calendar-hero.jpg");
+  background-image: linear-gradient(var(--pink-overlay), var(--pink-overlay)), url("Images/care-calendar-hero.jpg");
   /* Zoomed in on the plant, like in Figma */
   background-size: 126.74% auto;
   background-position: 34.9% 50%;
@@ -1228,14 +1228,14 @@ a {
 
 /* The album photo is zoomed in on the middle band, like in Figma */
 .photo-hero-album {
-  background-image: url("images/care-calendar-hero.jpg");
+  background-image: url("Images/care-calendar-hero.jpg");
   background-size: 100% auto;
   background-position: center 54%;
 }
 
 .photo-hero-calendar {
   height: 480px;
-  background-image: url("images/care-calendar-hero.jpg");
+  background-image: url("Images/care-calendar-hero.jpg");
 }
 
 /* The back button sits 64px in and 48px down */
